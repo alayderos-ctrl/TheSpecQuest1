@@ -448,7 +448,7 @@ function closeQuestion() {
 // --- Part 7: Timer functions ---
 function startTimer() {
   clearInterval(timerInterval);
-  countdown = 20;
+  countdown = 40;
   timerDiv.textContent = 'Time: ' + countdown;
   timerInterval = setInterval(() => {
     countdown--;
@@ -489,4 +489,5 @@ startCountdown();
 
 </script>
 </body>
+
 </html>
